@@ -1,0 +1,28 @@
+// MIXINS
+// Reusable styling functions used throughout the project
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+// Button
+
+@mixin button-style {
+    padding: 12px 28px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+// Card Shadow
+
+@mixin card-shadow {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+// Section Padding
+
+@mixin section-padding {
+    padding: $section-padding;
+}

@@ -1,0 +1,65 @@
+// CONTACT SECTION
+// Contact information and contact form styling
+.contact {
+    padding: 70px 0;
+    background-color: $primary-color;
+    color: $white-color;
+
+    .contact-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 70px;
+        align-items: center;
+    }
+
+    .contact-info {
+        span {
+            color: $accent-color;
+            letter-spacing: 5px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        h2 {
+            font-family: $heading-font;
+            font-size: 4rem;
+            margin: 18px 0;
+        }
+
+        p {
+            line-height: 1.8;
+            color: rgba(255,255,255,.9);
+        }
+    }
+
+    .contact-details {
+        margin-top: 30px;
+    }
+
+    .contact-form {
+        background-color: $background-color;
+        padding: 40px;
+        border-radius: 28px;
+
+        input,
+        textarea {
+            width: 100%;
+            margin-bottom: 18px;
+            padding: 14px 18px;
+            border: 1px solid rgba(61,15,15,.15);
+            border-radius: 12px;
+            outline: none;
+            font-family: $main-font;
+        }
+
+        button {
+            width: 100%;
+            border: none;
+            background-color: $primary-color;
+            color: $white-color;
+            padding: 14px;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+    }
+}

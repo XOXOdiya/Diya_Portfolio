@@ -1,0 +1,23 @@
+// MAIN STYLESHEET
+// Imports all SCSS partials used throughout the project
+@import "variables";
+@import "mixins";
+
+// Base
+@import "base";
+
+// Sections
+@import "navbar";
+@import "hero";
+@import "about";
+@import "skills";
+@import "projects";
+@import "experience";
+@import "contact";
+@import "footer";
+
+// Effects
+@import "animations";
+
+// Responsive
+@import "responsive";

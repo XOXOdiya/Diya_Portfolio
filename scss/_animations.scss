@@ -1,0 +1,46 @@
+// =====================================================
+// ANIMATIONS
+// =====================================================
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-btn,
+.hero-btn-outline,
+.github-link,
+.project-card,
+.skill-card {
+  transition: all 0.3s ease;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes floatImage {
+
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+
+}
+
+.hero-image img {
+  animation: floatImage 4s ease-in-out infinite;
+}

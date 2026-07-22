@@ -1,0 +1,78 @@
+// ABOUT SECTION
+// Personal information and educational background
+.about {
+  background-color: #3c0e0e; // Adjust to your preferred "dark red"
+  color: #fff;
+  padding: 60px 0;
+
+  .about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap; // Ensures responsiveness for smaller screens
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px; // Space between the image and text
+  }
+
+  .about-left {
+    flex: 1 1 300px; // Flex-grow, shrink, basis
+    display: flex;
+    justify-content: center;
+
+    .about-image img {
+      max-width: 250px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+  }
+
+  .about-right {
+    flex: 2 1 500px; // Text area takes more space
+    .section-tag {
+      font-size: 14px;
+      color: #ffcc99; // Accent color for the tag
+      display: inline-block;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .about-tags {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+
+      span {
+        background-color: transparent;
+        border: 1px solid #fff;
+        padding: 8px 12px;
+        border-radius: 20px;
+        font-size: 14px;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .about-container {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .about-left {
+      margin-bottom: 20px;
+    }
+  }
+}

@@ -1,0 +1,52 @@
+// RESPONSIVE DESIGN
+// Media queries for mobile, tablet and desktop breakpoints
+
+// =====================================================
+// RESPONSIVE DESIGN
+// =====================================================
+
+@media (max-width: 1140px) {
+
+  .hero-content h1 {
+    font-size: 4rem;
+  }
+
+}
+
+@media (max-width: 960px) {
+
+  .hero-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+}
+
+@media (max-width: 720px) {
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 540px) {
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-image img {
+    width: 280px;
+    height: 360px;
+  }
+
+}
